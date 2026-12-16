@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for Nel3abSawa (نلعب سوا) — Games, Chat & Voice Rooms." />
+  <title>سياسة الخصوصية | Nel3abSawa — نلعب سوا</title>
+
+  <!-- Google Fonts: Cairo for Arabic, Plus Jakarta Sans for English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #07090f;
+      --bg-elevated: #0d111b;
+      --bg-card: rgba(17, 23, 38, 0.72);
+      --bg-card-hover: rgba(23, 31, 51, 0.88);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(212, 175, 55, 0.35);
+
+      --text-primary: #f5f7fb;
+      --text-secondary: #a6b0c3;
+      --text-muted: #737e94;
+
+      --gold-1: #f6e29c;
+      --gold-2: #d4af37;
+      --gold-3: #9e7716;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+
+      --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.85;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+    }
+
+    /* Ambient luxury backdrop */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 12%, rgba(212, 175, 55, 0.12), transparent 38%),
+        radial-gradient(circle at 85% 18%, rgba(56, 189, 248, 0.09), transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(212, 175, 55, 0.06), transparent 45%),
+        var(--bg-base);
+    }
+
+    .ambient-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 35%, transparent 82%);
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(7, 9, 15, 0.75);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #11131a;
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2), var(--gold-3));
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .lang-btn.active {
+      color: #0b0e17;
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 44px 24px 80px;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(155deg, rgba(21, 28, 46, 0.85), rgba(11, 15, 25, 0.92));
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 32px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -90px;
+      inset-inline-end: -90px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.18), transparent 70%);
+      pointer-events: none;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-1);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .pill.cyan {
+      background: rgba(56, 189, 248, 0.1);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.25);
+    }
+
+    .pill.emerald {
+      background: rgba(52, 211, 153, 0.1);
+      color: #6ee7b7;
+      border-color: rgba(52, 211, 153, 0.25);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.7rem);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 14px;
+      background: linear-gradient(120deg, #ffffff 15%, var(--gold-1) 65%, var(--gold-2) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+      max-width: 780px;
+    }
+
+    .meta-bar {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-item strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    /* Quick Summary Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .summary-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+    }
+
+    .summary-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-accent);
+      background: var(--bg-card-hover);
+    }
+
+    .summary-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .summary-card h3 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .summary-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Policy Sections */
+    .policy-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+    }
+
+    .policy-card:hover {
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .section-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--gold-1);
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      flex-shrink: 0;
+    }
+
+    .policy-card h2 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .policy-card p {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      font-size: 0.98rem;
+    }
+
+    .policy-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-inline-start: 22px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      inset-inline-start: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
+    }
+
+    .clean-list li strong {
+      color: var(--text-primary);
+    }
+
+    .callout {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      color: #cfefff;
+      font-size: 0.93rem;
+    }
+
+    /* Contact Box */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    .contact-item:hover {
+      border-color: var(--border-accent);
+      background: rgba(212, 175, 55, 0.06);
+      transform: translateY(-2px);
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-value {
+      font-size: 0.96rem;
+      color: var(--gold-1);
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1040px;
+      margin: 44px auto 0;
+      padding: 24px 24px 48px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--gold-1);
+    }
+
+    /* Language Visibility */
+    [data-lang-block="en"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang-block="ar"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang-block="en"] {
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 28px 22px;
+      }
+      .policy-card {
+        padding: 22px 20px;
+      }
+      .topbar-inner {
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <div class="ambient-grid"></div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand">
+        <div class="brand-badge">NS</div>
+        <div class="brand-text">
+          <span class="brand-title">Nel3abSawa | نلعب سوا</span>
+          <span class="brand-sub" data-lang-block="ar">سياسة الخصوصية الرسمية</span>
+          <span class="brand-sub" data-lang-block="en">Official Privacy Policy</span>
+        </div>
+      </a>
+
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" id="btn-ar" onclick="setLanguage('ar')">العربية</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- ==================== ARABIC VERSION ==================== -->
+    <div data-lang-block="ar">
+      <section class="hero">
+        <div class="pill-row">
+          <span class="pill">✦ خصوصية شفافة</span>
+          <span class="pill cyan">🌐 إذن الإنترنت فقط</span>
+          <span class="pill emerald">⚡ يدعم اللعب أوفلاين</span>
+        </div>
+        <h1>سياسة الخصوصية لتطبيق نلعب سوا (Nel3abSawa)</h1>
+        <p>
+          نحن في تطبيق <strong>نلعب سوا (Nel3abSawa)</strong> نضع خصوصيتك وبساطة تجربتك في مقدمة أولوياتنا. يجمع التطبيق الحد الأدنى المطلق من البيانات لتشغيل الحساب والألعاب الجماعية والدردشة والغرف الصوتية، دون أي أذونات إضافية أو تتبع غير ضروري.
+        </p>
+        <div class="meta-bar">
+          <div class="meta-item"><strong>التطبيق:</strong> Nel3abSawa | نلعب سوا</div>
+          <div class="meta-item"><strong>آخر تحديث:</strong> 17 ديسمبر 2026</div>
+          <div class="meta-item"><strong>المطور:</strong> Bahy Osama</div>
+        </div>
+      </section>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="summary-icon">🔐</div>
+          <h3>بيانات تسجيل دخول محدودة</h3>
+          <p>نجمع فقط الاسم، البريد الإلكتروني، وكلمة المرور التي تختارها — لا أكثر.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📡</div>
+          <h3>إذن الإنترنت فقط</h3>
+          <p>لا يطلب التطبيق أي أذونات للكاميرا أو الموقع أو جهات الاتصال أو الملفات.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📴</div>
+          <h3>لعب أوفلاين آمن</h3>
+          <p>يمكنك اللعب دون اتصال بالإنترنت محليًا على جهازك دون إرسال أي بيانات.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">🛡️</div>
+          <h3>عدم بيع أو مشاركة البيانات</h3>
+          <p>بياناتك تخص حسابك فقط ولا تُباع أو تُستغل لأغراض إعلانية.</p>
+        </div>
+      </div>
+
+      <div class="policy-stack">
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">01</span>
+            <h2>البيانات التي نجمعها عند التسجيل</h2>
+          </div>
+          <p>
+            نعتمد مبدأ تقليل البيانات؛ فعند إنشاء حسابك في <strong>Nel3abSawa</strong> لا نطلب سوى ثلاثة عناصر أساسية:
+          </p>
+          <ul class="clean-list">
+            <li><strong>الاسم:</strong> للتعريف بك داخل غرف اللعب، الدردشة، والغرف الصوتية.</li>
+            <li><strong>عنوان البريد الإلكتروني:</strong> لإدارة الحساب، التحقق، واستعادة الوصول عند الحاجة.</li>
+            <li><strong>كلمة المرور:</strong> يختارها المستخدم بنفسه وتُحفظ مشفّرة بالكامل ولا يمكن الاطلاع عليها بصورتها الأصلية.</li>
+          </ul>
+          <div class="callout">
+            لا يقوم التطبيق بجمع أي بيانات شخصية إضافية أو حساسة، ولا يطلب أرقام هواتف أو صورًا أو بيانات موقع جغرافي.
+          </div>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">02</span>
+            <h2>أذونات التطبيق (Permissions)</h2>
+          </div>
+          <p>
+            تم تصميم التطبيق ليعمل بأقل مستوى ممكن من الأذونات:
+          </p>
+          <ul class="clean-list">
+            <li><strong>إذن الإنترنت (Internet):</strong> هو الإذن الوحيد الذي يستخدمه التطبيق، وذلك لتمكين تسجيل الدخول، اللعب الجماعي المباشر، الدردشة، والغرف الصوتية.</li>
+            <li><strong>عدم وجود أذونات أخرى:</strong> لا يطلب التطبيق أي أذونات أخرى على نظام الجهاز.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">03</span>
+            <h2>وضع اللعب دون اتصال بالإنترنت (Offline Mode)</h2>
+          </div>
+          <p>
+            يتيح التطبيق إمكانية اللعب أوفلاين دون الحاجة إلى اتصال شبكي. وفي هذا الوضع تتم جميع الجولات محليًا على جهازك ولا يتم جمع أو إرسال أي بيانات إلى الخوادم.
+          </p>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">04</span>
+            <h2>كيفية استخدام البيانات وحمايتها</h2>
+          </div>
+          <ul class="clean-list">
+            <li>نستخدم الاسم والبريد الإلكتروني وكلمة المرور المشفّرة حصريًا لتشغيل حسابك وتقديم خدمات الألعاب والدردشة والغرف الصوتية.</li>
+            <li>تنتقل البيانات عبر قنوات اتصال آمنة ومشفّرة (HTTPS / TLS)، وتُخزّن كلمات المرور بتجزئة تشفيرية آمنة.</li>
+            <li>لا نبيع بيانات المستخدمين ولا نؤجرها أو نشاركها مع جهات خارجية لأغراض تسويقية أو إعلانية.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">05</span>
+            <h2>حقوقك وحذف الحساب</h2>
+          </div>
+          <p>
+            لك كامل الحق في تعديل بيانات حسابك الأساسية أو طلب <strong>حذف حسابك وبياناتك المرتبطة به نهائيًا</strong> في أي وقت عبر التواصل المباشر معنا على البريد الإلكتروني الموضح أدناه.
+          </p>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">06</span>
+            <h2>التحديثات والتواصل</h2>
+          </div>
+          <p>
+            قد نقوم بتحديث هذه السياسة عند الحاجة مع تحديث تاريخ «آخر تحديث» في أعلى الصفحة. لأي استفسارات أو طلبات حذف البيانات:
+          </p>
+          <div class="contact-grid">
+            <a class="contact-item" href="mailto:dev.bahy1@gmail.com">
+              <span class="contact-label">البريد الإلكتروني للتواصل</span>
+              <span class="contact-value">dev.bahy1@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/BahyOsama" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">حساب المطور على GitHub</span>
+              <span class="contact-value">https://github.com/BahyOsama</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <div data-lang-block="en">
+      <section class="hero">
+        <div class="pill-row">
+          <span class="pill">✦ Transparent Privacy</span>
+          <span class="pill cyan">🌐 Internet Permission Only</span>
+          <span class="pill emerald">⚡ Offline Play Supported</span>
+        </div>
+        <h1>Privacy Policy for Nel3abSawa (نلعب سوا)</h1>
+        <p>
+          At <strong>Nel3abSawa (نلعب سوا)</strong>, we respect your privacy and keep data collection strictly minimal. Our app collects only the essential credentials needed for your account and multiplayer/social features, requires no extra device permissions, and supports offline play.
+        </p>
+        <div class="meta-bar">
+          <div class="meta-item"><strong>App:</strong> Nel3abSawa | نلعب سوا</div>
+          <div class="meta-item"><strong>Last Updated:</strong> December 17, 2026</div>
+          <div class="meta-item"><strong>Developer:</strong> Bahy Osama</div>
+        </div>
+      </section>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="summary-icon">🔐</div>
+          <h3>Minimal Sign-Up Data</h3>
+          <p>We collect only your name, email address, and a password you choose—nothing else.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📡</div>
+          <h3>Internet Permission Only</h3>
+          <p>No requests for location, contacts, camera, storage, or any other device permissions.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">📴</div>
+          <h3>Offline Mode</h3>
+          <p>Play offline locally on your device with zero data sent to our servers.</p>
+        </div>
+        <div class="summary-card">
+          <div class="summary-icon">🛡️</div>
+          <h3>No Data Selling</h3>
+          <p>Your account info is never sold, rented, or shared for advertising.</p>
+        </div>
+      </div>
+
+      <div class="policy-stack">
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">01</span>
+            <h2>Information We Collect</h2>
+          </div>
+          <p>
+            Following strict data minimization, creating an account in <strong>Nel3abSawa</strong> only involves:
+          </p>
+          <ul class="clean-list">
+            <li><strong>Name:</strong> Displayed in game sessions, chat, and voice rooms.</li>
+            <li><strong>Email Address:</strong> Used for sign-in, account verification, and account support/recovery.</li>
+            <li><strong>Password:</strong> Chosen by you and stored securely in encrypted/hashed form.</li>
+          </ul>
+          <div class="callout">
+            We do not collect sensitive personal data, precise location, phone numbers, contacts, or media files.
+          </div>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">02</span>
+            <h2>App Permissions</h2>
+          </div>
+          <p>
+            <strong>Nel3abSawa</strong> uses minimal permissions by design:
+          </p>
+          <ul class="clean-list">
+            <li><strong>Internet Access:</strong> The sole permission used by the app, required for authentication, online multiplayer games, text chat, and voice rooms.</li>
+            <li><strong>No Additional Permissions:</strong> The app requests no other permissions on your device.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">03</span>
+            <h2>Offline Gameplay</h2>
+          </div>
+          <p>
+            You can play offline without an internet connection. While playing offline, gameplay runs locally on your device and no data is collected or transmitted to our servers.
+          </p>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">04</span>
+            <h2>How We Use &amp; Protect Data</h2>
+          </div>
+          <ul class="clean-list">
+            <li>Your name, email, and hashed password are used strictly to authenticate your account and provide games, chat, and voice room functionality.</li>
+            <li>Traffic is protected over encrypted connections (HTTPS / TLS), and passwords are stored using secure cryptographic hashing.</li>
+            <li>We never sell, rent, or share your personal data with third parties for marketing or advertising.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">05</span>
+            <h2>Your Rights &amp; Account Deletion</h2>
+          </div>
+          <p>
+            You may update your profile details or request <strong>permanent deletion of your account and associated data</strong> at any time by contacting us via email below.
+          </p>
+        </article>
+
+        <article class="policy-card">
+          <div class="section-head">
+            <span class="section-num">06</span>
+            <h2>Policy Updates &amp; Contact</h2>
+          </div>
+          <p>
+            We may update this policy periodically and reflect changes with a new "Last Updated" date above. For questions or deletion requests:
+          </p>
+          <div class="contact-grid">
+            <a class="contact-item" href="mailto:dev.bahy1@gmail.com">
+              <span class="contact-label">Support Email</span>
+              <span class="contact-value">dev.bahy1@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://github.com/BahyOsama" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">Developer GitHub</span>
+              <span class="contact-value">https://github.com/BahyOsama</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <span data-lang-block="ar">© 2026 Nel3abSawa | نلعب سوا — جميع الحقوق محفوظة.</span>
+      <span data-lang-block="en">© 2026 Nel3abSawa | نلعب سوا — All rights reserved.</span>
+    </div>
+    <div>
+      <a href="mailto:dev.bahy1@gmail.com">dev.bahy1@gmail.com</a> ·
+      <a href="https://github.com/BahyOsama" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <script>
+    function setLanguage(lang) {
+      const htmlEl = document.documentElement;
+      const btnAr = document.getElementById('btn-ar');
+      const btnEn = document.getElementById('btn-en');
+
+      if (lang === 'en') {
+        htmlEl.setAttribute('lang', 'en');
+        htmlEl.setAttribute('dir', 'ltr');
+        btnEn.classList.add('active');
+        btnAr.classList.remove('active');
+        document.title = 'Privacy Policy | Nel3abSawa — نلعب سوا';
+      } else {
+        htmlEl.setAttribute('lang', 'ar');
+        htmlEl.setAttribute('dir', 'rtl');
+        btnAr.classList.add('active');
+        btnEn.classList.remove('active');
+        document.title = 'سياسة الخصوصية | Nel3abSawa — نلعب سوا';
+      }
+    }
+  </script>
+</body>
+</html>
